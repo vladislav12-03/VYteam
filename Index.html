@@ -1,10 +1,63 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>VYteam</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VYteam — Coming soon</title>
+  <meta name="description" content="VYteam — Independent Technology Team. Our website is under development. Tea and cookie supplies are running low.">
+  <meta name="theme-color" content="#090D14">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>VYteam</h1>
-  <p>Infrastructure setup in progress.</p>
+  <header class="header">
+    <a class="brand" href="./" aria-label="VYteam">VYteam</a>
+    <div class="header-right">
+      <span class="badge"><i class="dot dot-accent" aria-hidden="true"></i><span data-i18n="badge">UNDER DEVELOPMENT</span></span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero" aria-labelledby="title">
+      <p class="logo">VYteam</p>
+      <p class="status-line" data-i18n="status">WEBSITE UNDER DEVELOPMENT</p>
+      <h1 id="title" data-i18n="title">Coming soon.</h1>
+      <p class="lead"><span data-i18n="lead1">Our developers are working hard.</span><br><span data-i18n="lead2">Unfortunately, our tea and cookie supplies are running critically low.</span></p>
+      <p class="note" data-i18n="note">We’re building something interesting. Please be patient while we turn code, tea and questionable decisions into something useful.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="panel-title">
+      <h2 id="panel-title" class="visually-hidden" data-i18n="panelTitle">System status</h2>
+      <table>
+        <thead><tr><th scope="col" data-i18n="thParam">Parameter</th><th scope="col" data-i18n="thStatus">Status</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" data-i18n="r1">Developers</th><td><i class="dot dot-ok" aria-hidden="true"></i><span data-i18n="v1">Working</span></td></tr>
+          <tr><th scope="row" data-i18n="r2">Tea supply</th><td><i class="dot dot-bad" aria-hidden="true"></i><span data-i18n="v2">Critical</span></td></tr>
+          <tr><th scope="row" data-i18n="r3">Cookies</th><td><i class="dot dot-warn" aria-hidden="true"></i><span data-i18n="v3">404 Not Found</span></td></tr>
+          <tr><th scope="row" data-i18n="r4">Motivation</th><td><i class="dot dot-ok" aria-hidden="true"></i><span data-i18n="v4">99%</span></td></tr>
+          <tr><th scope="row" data-i18n="r5">Website</th><td><i class="dot dot-accent" aria-hidden="true"></i><span data-i18n="v5">Coming soon</span></td></tr>
+        </tbody>
+      </table>
+      <div class="progress">
+        <div class="progress-head"><span data-i18n="progress">Website development: ∞%</span></div>
+        <p class="caption" data-i18n="eta">No estimated completion date available.</p>
+      </div>
+    </section>
+
+    <p class="built" data-i18n="built">Built with code, tea and determination.</p>
+  </main>
+
+  <footer class="footer">
+    <span>VYteam © 2026</span>
+    <span data-i18n="tagline">Independent Technology Team</span>
+    <a href="https://github.com/vladislav12-03/VYteam-" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
